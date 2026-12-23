@@ -42,5 +42,5 @@ group :development, :test do
   gem "rubocop-rails-omakase", require: false
 end
 
-gem "geoblacklight", "~> 6.0.0.pre.beta.3"
+gem "geoblacklight", "~> 6.0.0.pre.beta.4"
 gem "rsolr", ">= 1.0", "< 4"
